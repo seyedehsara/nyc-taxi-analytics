@@ -1,0 +1,42 @@
+# AWS credentials
+*.csv
+de-zoomcamp-user-accessKeys.csv
+de-zoomcamp-user-credentials.csv
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+terraform.tfvars
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# dbt
+logs/
+target/
+dbt_packages/
+
+# Mage
+mage/.env
+# Mage cached data files
+mage/mage_data/
+*.parquet
+*.db
+
+# datasets
+*.parquet
+*.csv
+
+# terraform binaries
+*.exe
+
+# dbt
+target/
+logs/
+dbt_packages/
+
+# mage
+mage-ai.db

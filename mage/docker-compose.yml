@@ -1,0 +1,14 @@
+version: '3'
+services:
+  mage:
+    image: mageai/mageai:latest
+    command: mage start nyc_taxi_pipeline
+    environment:
+      - AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID}
+      - AWS_SECRET_ACCESS_KEY=${AWS_SECRET_ACCESS_KEY}
+      - AWS_DEFAULT_REGION=eu-west-1
+    ports:
+      - "6789:6789"
+    volumes:
+      - .:/home/src
+    restart: on-failure
